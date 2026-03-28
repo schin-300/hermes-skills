@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hermes Network"
+  short_description: "Launch chat-only peer space"
+  default_prompt: "Open Hermes Network so I can host or join a chat-only peer session."
