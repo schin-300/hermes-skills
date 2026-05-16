@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hermes Tweet"
+  short_description: "Use X/Twitter from Hermes"
+  default_prompt: "Use Hermes Tweet to search Twitter/X, read tweet replies, or prepare an approval-gated X action."
